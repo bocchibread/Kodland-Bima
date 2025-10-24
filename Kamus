@@ -1,0 +1,13 @@
+meme_dict = {
+            "SKIBIDI": "Sesuatu yang sangat tidak baik",
+            "TWIN / GNG": "Tanggapan untuk teman",
+            "TS PMO": "Sesuatu yang bikin kamu kesal"
+            }
+
+for i in range(5):
+    word = input("hey there gng, today im gonna show u the meaning of Gen Z words these days, now the first thing u do is write the words Gen Z always says (dont forget to use bold letters!): ")
+
+    if word in meme_dict.keys():
+        print("bet ur in")
+    else:
+        print("nah ur out")
